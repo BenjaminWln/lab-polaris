@@ -1,0 +1,19 @@
+# local data
+data/
+users.csv
+orders.csv
+# Python / Spark / dbt artifacts
+.venv/
+__pycache__/
+*.pyc
+spark-warehouse/
+metastore_db/
+derby.log
+target/
+dbt_packages/
+logs/
+*.duckdb
+*.duckdb.wal
+polaris/deployment/charts/
+docs/
+warehouse/
